@@ -1,12 +1,12 @@
 {
   "audit": {
     "flagsLogged": 29,
-    "resolved": 27,
-    "realMove": 18,
+    "resolved": 28,
+    "realMove": 19,
     "moveUp": 6,
-    "moveDown": 12,
+    "moveDown": 13,
     "noise": 9,
-    "verdict": "Volume flags preceded a real (\u22653%) move 67% of the time \u2014 6 up, 12 down. Note: this only says something moved, NOT which way. A volume flag is not a buy signal."
+    "verdict": "Volume flags preceded a real (\u22653%) move 68% of the time \u2014 6 up, 13 down. Note: this only says something moved, NOT which way. A volume flag is not a buy signal."
   },
   "flags": [
     {
@@ -19,7 +19,7 @@
       "ticker": "COIN",
       "anchor": 97.38,
       "date": "2026-12-04T08:45:06.125820+00:00",
-      "resolved": false
+      "resolved": true
     },
     {
       "ticker": "JPM",
@@ -185,72 +185,72 @@
     }
   ],
   "regime": {
-    "label": "NORMAL \u00b7 VIX 21.4",
+    "label": "NORMAL \u00b7 VIX 21.8",
     "note": "Ordinary conditions. Standard risk/reward."
   },
   "watchlist": [
     {
       "ticker": "MSFT",
-      "price": "467.11",
-      "change": "-10.34%",
+      "price": "450.00",
+      "change": "-19.04%",
       "volume": "Normal"
     },
     {
       "ticker": "V",
-      "price": "430.33",
-      "change": "+2.36%",
+      "price": "430.89",
+      "change": "-1.30%",
       "volume": "Normal"
     },
     {
       "ticker": "MA",
-      "price": "666.83",
-      "change": "+3.04%",
+      "price": "668.03",
+      "change": "-0.69%",
       "volume": "Normal"
     },
     {
       "ticker": "JPM",
-      "price": "320.91",
-      "change": "-5.05%",
+      "price": "317.70",
+      "change": "-9.77%",
       "volume": "Normal"
     },
     {
       "ticker": "NVDA",
-      "price": "150.57",
-      "change": "-27.15%",
+      "price": "138.81",
+      "change": "-30.64%",
       "volume": "Normal"
     },
     {
       "ticker": "GS",
-      "price": "842.57",
-      "change": "-5.97%",
+      "price": "819.50",
+      "change": "-11.69%",
       "volume": "Normal"
     },
     {
       "ticker": "GAP",
-      "price": "21.76",
-      "change": "-1.05%",
+      "price": "21.50",
+      "change": "-9.47%",
       "volume": "Normal"
     },
     {
       "ticker": "ESTC",
-      "price": "80.94",
-      "change": "-10.53%",
+      "price": "80.07",
+      "change": "-10.72%",
       "volume": "Normal"
     },
     {
       "ticker": "HOOD",
-      "price": "73.20",
-      "change": "-14.57%",
+      "price": "69.06",
+      "change": "-20.99%",
       "volume": "Normal"
     },
     {
       "ticker": "COIN",
-      "price": "97.38",
-      "change": "-33.05%",
-      "volume": "Volume expansion"
+      "price": "91.32",
+      "change": "-39.72%",
+      "volume": "Normal"
     }
   ],
   "feed": "Yahoo (free)",
   "status": "LIVE SYNC",
-  "lastRun": "2026-12-04T08:45:06.125868+00:00"
+  "lastRun": "2026-12-04T21:14:51.430720+00:00"
 }
