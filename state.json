@@ -1,6 +1,6 @@
 {
   "audit": {
-    "flagsLogged": 28,
+    "flagsLogged": 29,
     "resolved": 27,
     "realMove": 18,
     "moveUp": 6,
@@ -13,6 +13,12 @@
       "ticker": "V",
       "anchor": 428.75,
       "date": "2026-12-01T03:17:46.894770+00:00",
+      "resolved": false
+    },
+    {
+      "ticker": "COIN",
+      "anchor": 97.38,
+      "date": "2026-12-04T08:45:06.125820+00:00",
       "resolved": false
     },
     {
@@ -179,72 +185,72 @@
     }
   ],
   "regime": {
-    "label": "NORMAL \u00b7 VIX 19.5",
+    "label": "NORMAL \u00b7 VIX 21.4",
     "note": "Ordinary conditions. Standard risk/reward."
   },
   "watchlist": [
     {
       "ticker": "MSFT",
-      "price": "467.50",
-      "change": "-10.27%",
+      "price": "467.11",
+      "change": "-10.34%",
       "volume": "Normal"
     },
     {
       "ticker": "V",
-      "price": "427.14",
-      "change": "+1.60%",
+      "price": "430.33",
+      "change": "+2.36%",
       "volume": "Normal"
     },
     {
       "ticker": "MA",
-      "price": "659.29",
-      "change": "+1.87%",
+      "price": "666.83",
+      "change": "+3.04%",
       "volume": "Normal"
     },
     {
       "ticker": "JPM",
-      "price": "319.23",
-      "change": "-5.55%",
+      "price": "320.91",
+      "change": "-5.05%",
       "volume": "Normal"
     },
     {
       "ticker": "NVDA",
-      "price": "148.50",
-      "change": "-28.15%",
+      "price": "150.57",
+      "change": "-27.15%",
       "volume": "Normal"
     },
     {
       "ticker": "GS",
-      "price": "840.37",
-      "change": "-6.22%",
+      "price": "842.57",
+      "change": "-5.97%",
       "volume": "Normal"
     },
     {
       "ticker": "GAP",
-      "price": "21.85",
-      "change": "-0.64%",
+      "price": "21.76",
+      "change": "-1.05%",
       "volume": "Normal"
     },
     {
       "ticker": "ESTC",
-      "price": "79.61",
-      "change": "-12.00%",
+      "price": "80.94",
+      "change": "-10.53%",
       "volume": "Normal"
     },
     {
       "ticker": "HOOD",
-      "price": "72.72",
-      "change": "-15.13%",
+      "price": "73.20",
+      "change": "-14.57%",
       "volume": "Normal"
     },
     {
       "ticker": "COIN",
-      "price": "98.34",
-      "change": "-32.39%",
-      "volume": "Normal"
+      "price": "97.38",
+      "change": "-33.05%",
+      "volume": "Volume expansion"
     }
   ],
   "feed": "Yahoo (free)",
   "status": "LIVE SYNC",
-  "lastRun": "2026-12-03T15:21:31.111355+00:00"
+  "lastRun": "2026-12-04T08:45:06.125868+00:00"
 }
