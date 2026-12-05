@@ -185,7 +185,7 @@
     }
   ],
   "regime": {
-    "label": "NORMAL \u00b7 VIX 21.8",
+    "label": "NORMAL \u00b7 VIX 21.7",
     "note": "Ordinary conditions. Standard risk/reward."
   },
   "watchlist": [
@@ -197,20 +197,20 @@
     },
     {
       "ticker": "V",
-      "price": "430.89",
-      "change": "-1.30%",
+      "price": "430.97",
+      "change": "-1.28%",
       "volume": "Normal"
     },
     {
       "ticker": "MA",
-      "price": "668.03",
+      "price": "668.06",
       "change": "-0.69%",
       "volume": "Normal"
     },
     {
       "ticker": "JPM",
-      "price": "317.70",
-      "change": "-9.77%",
+      "price": "317.85",
+      "change": "-9.73%",
       "volume": "Normal"
     },
     {
@@ -227,14 +227,14 @@
     },
     {
       "ticker": "GAP",
-      "price": "21.50",
-      "change": "-9.47%",
+      "price": "21.49",
+      "change": "-9.52%",
       "volume": "Normal"
     },
     {
       "ticker": "ESTC",
-      "price": "80.07",
-      "change": "-10.72%",
+      "price": "80.06",
+      "change": "-10.73%",
       "volume": "Normal"
     },
     {
@@ -252,5 +252,5 @@
   ],
   "feed": "Yahoo (free)",
   "status": "LIVE SYNC",
-  "lastRun": "2026-12-04T21:14:51.430720+00:00"
+  "lastRun": "2026-12-05T02:57:15.452127+00:00"
 }
