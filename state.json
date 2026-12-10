@@ -191,72 +191,72 @@
     }
   ],
   "regime": {
-    "label": "NORMAL \u00b7 VIX 21.8",
+    "label": "NORMAL \u00b7 VIX 20.7",
     "note": "Ordinary conditions. Standard risk/reward."
   },
   "watchlist": [
     {
       "ticker": "MSFT",
-      "price": "476.88",
-      "change": "-10.13%",
+      "price": "457.89",
+      "change": "-16.01%",
       "volume": "Normal"
     },
     {
       "ticker": "V",
-      "price": "437.47",
-      "change": "+3.51%",
+      "price": "439.72",
+      "change": "+4.16%",
       "volume": "Normal"
     },
     {
       "ticker": "MA",
-      "price": "677.43",
-      "change": "+3.79%",
+      "price": "676.70",
+      "change": "+3.19%",
       "volume": "Normal"
     },
     {
       "ticker": "JPM",
-      "price": "311.53",
-      "change": "-6.86%",
+      "price": "312.69",
+      "change": "-8.59%",
       "volume": "Normal"
     },
     {
       "ticker": "NVDA",
-      "price": "129.86",
-      "change": "-30.42%",
+      "price": "132.82",
+      "change": "-25.66%",
       "volume": "Normal"
     },
     {
       "ticker": "GS",
-      "price": "806.23",
-      "change": "-6.88%",
+      "price": "816.21",
+      "change": "-9.93%",
       "volume": "Normal"
     },
     {
       "ticker": "GAP",
-      "price": "20.38",
-      "change": "-5.12%",
+      "price": "20.44",
+      "change": "-8.05%",
       "volume": "Normal"
     },
     {
       "ticker": "ESTC",
-      "price": "84.84",
-      "change": "-1.44%",
-      "volume": "Volume expansion"
+      "price": "83.66",
+      "change": "-7.31%",
+      "volume": "Normal"
     },
     {
       "ticker": "HOOD",
-      "price": "69.38",
-      "change": "-14.25%",
+      "price": "74.35",
+      "change": "-10.77%",
       "volume": "Normal"
     },
     {
       "ticker": "COIN",
-      "price": "98.67",
-      "change": "-26.78%",
+      "price": "107.39",
+      "change": "-21.09%",
       "volume": "Normal"
     }
   ],
   "feed": "Yahoo (free)",
   "status": "LIVE SYNC",
-  "lastRun": "2026-12-08T23:49:41.165305+00:00"
+  "lastRun": "2026-12-10T03:47:19.341356+00:00"
 }
