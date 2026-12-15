@@ -197,72 +197,72 @@
     }
   ],
   "regime": {
-    "label": "ELEVATED \u00b7 VIX 23.2",
+    "label": "ELEVATED \u00b7 VIX 23.7",
     "note": "Choppier than usual \u2014 stops get hit more often. Your call whether to give room or size down."
   },
   "watchlist": [
     {
       "ticker": "MSFT",
-      "price": "439.91",
-      "change": "-15.59%",
+      "price": "428.19",
+      "change": "-18.27%",
       "volume": "Normal"
     },
     {
       "ticker": "V",
-      "price": "429.40",
-      "change": "+0.90%",
+      "price": "428.69",
+      "change": "+0.69%",
       "volume": "Normal"
     },
     {
       "ticker": "MA",
-      "price": "661.33",
-      "change": "+0.09%",
+      "price": "656.65",
+      "change": "-0.69%",
       "volume": "Normal"
     },
     {
       "ticker": "JPM",
-      "price": "302.90",
-      "change": "-11.79%",
+      "price": "294.09",
+      "change": "-15.05%",
       "volume": "Normal"
     },
     {
       "ticker": "NVDA",
-      "price": "127.53",
-      "change": "-26.59%",
+      "price": "123.62",
+      "change": "-24.09%",
       "volume": "Normal"
     },
     {
       "ticker": "GS",
-      "price": "792.53",
-      "change": "-14.49%",
+      "price": "778.32",
+      "change": "-15.08%",
       "volume": "Normal"
     },
     {
       "ticker": "GAP",
-      "price": "20.25",
-      "change": "-5.95%",
+      "price": "19.98",
+      "change": "-5.17%",
       "volume": "Normal"
     },
     {
       "ticker": "ESTC",
-      "price": "77.00",
-      "change": "-11.81%",
-      "volume": "Volume expansion"
+      "price": "76.44",
+      "change": "-13.28%",
+      "volume": "Normal"
     },
     {
       "ticker": "HOOD",
-      "price": "67.13",
-      "change": "-20.63%",
+      "price": "66.95",
+      "change": "-14.01%",
       "volume": "Normal"
     },
     {
       "ticker": "COIN",
-      "price": "97.53",
-      "change": "-28.43%",
+      "price": "94.69",
+      "change": "-25.82%",
       "volume": "Normal"
     }
   ],
   "feed": "Yahoo (free)",
   "status": "LIVE SYNC",
-  "lastRun": "2026-12-12T06:12:54.200000+00:00"
+  "lastRun": "2026-12-15T10:22:22.005792+00:00"
 }
