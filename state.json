@@ -197,72 +197,72 @@
     }
   ],
   "regime": {
-    "label": "ELEVATED \u00b7 VIX 23.7",
+    "label": "ELEVATED \u00b7 VIX 25.4",
     "note": "Choppier than usual \u2014 stops get hit more often. Your call whether to give room or size down."
   },
   "watchlist": [
     {
       "ticker": "MSFT",
-      "price": "428.19",
-      "change": "-18.27%",
+      "price": "422.28",
+      "change": "-19.39%",
       "volume": "Normal"
     },
     {
       "ticker": "V",
-      "price": "428.69",
-      "change": "+0.69%",
+      "price": "417.06",
+      "change": "-2.04%",
       "volume": "Normal"
     },
     {
       "ticker": "MA",
-      "price": "656.65",
-      "change": "-0.69%",
+      "price": "639.88",
+      "change": "-3.22%",
       "volume": "Normal"
     },
     {
       "ticker": "JPM",
-      "price": "294.09",
-      "change": "-15.05%",
+      "price": "290.41",
+      "change": "-16.11%",
       "volume": "Normal"
     },
     {
       "ticker": "NVDA",
-      "price": "123.62",
-      "change": "-24.09%",
+      "price": "119.22",
+      "change": "-26.79%",
       "volume": "Normal"
     },
     {
       "ticker": "GS",
-      "price": "778.32",
-      "change": "-15.08%",
+      "price": "773.76",
+      "change": "-15.58%",
       "volume": "Normal"
     },
     {
       "ticker": "GAP",
-      "price": "19.98",
-      "change": "-5.17%",
+      "price": "19.48",
+      "change": "-7.55%",
       "volume": "Normal"
     },
     {
       "ticker": "ESTC",
-      "price": "76.44",
-      "change": "-13.28%",
+      "price": "77.07",
+      "change": "-12.57%",
       "volume": "Normal"
     },
     {
       "ticker": "HOOD",
-      "price": "66.95",
-      "change": "-14.01%",
+      "price": "63.93",
+      "change": "-17.89%",
       "volume": "Normal"
     },
     {
       "ticker": "COIN",
-      "price": "94.69",
-      "change": "-25.82%",
+      "price": "90.30",
+      "change": "-29.26%",
       "volume": "Normal"
     }
   ],
   "feed": "Yahoo (free)",
   "status": "LIVE SYNC",
-  "lastRun": "2026-12-15T10:22:22.005792+00:00"
+  "lastRun": "2026-12-16T06:10:31.197389+00:00"
 }
