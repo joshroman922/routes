@@ -197,7 +197,7 @@
     }
   ],
   "regime": {
-    "label": "ELEVATED \u00b7 VIX 23.7",
+    "label": "ELEVATED \u00b7 VIX 23.8",
     "note": "Choppier than usual \u2014 stops get hit more often. Your call whether to give room or size down."
   },
   "watchlist": [
@@ -264,5 +264,5 @@
   ],
   "feed": "Yahoo (free)",
   "status": "LIVE SYNC",
-  "lastRun": "2026-12-16T21:26:18.384734+00:00"
+  "lastRun": "2026-12-17T01:50:48.959658+00:00"
 }
