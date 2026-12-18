@@ -197,72 +197,72 @@
     }
   ],
   "regime": {
-    "label": "NORMAL \u00b7 VIX 20.4",
+    "label": "NORMAL \u00b7 VIX 17.9",
     "note": "Ordinary conditions. Standard risk/reward."
   },
   "watchlist": [
     {
       "ticker": "MSFT",
-      "price": "439.20",
-      "change": "-13.24%",
+      "price": "448.01",
+      "change": "-11.86%",
       "volume": "Normal"
     },
     {
       "ticker": "V",
-      "price": "423.64",
-      "change": "+1.65%",
+      "price": "429.90",
+      "change": "+3.54%",
       "volume": "Normal"
     },
     {
       "ticker": "MA",
-      "price": "645.77",
-      "change": "+0.01%",
+      "price": "657.73",
+      "change": "+2.23%",
       "volume": "Normal"
     },
     {
       "ticker": "JPM",
-      "price": "300.90",
-      "change": "-8.81%",
+      "price": "305.60",
+      "change": "-5.71%",
       "volume": "Normal"
     },
     {
       "ticker": "NVDA",
-      "price": "137.77",
-      "change": "-11.38%",
+      "price": "138.78",
+      "change": "-8.07%",
       "volume": "Normal"
     },
     {
       "ticker": "GS",
-      "price": "814.51",
-      "change": "-7.18%",
+      "price": "826.79",
+      "change": "-5.31%",
       "volume": "Normal"
     },
     {
       "ticker": "GAP",
-      "price": "19.76",
-      "change": "+2.12%",
+      "price": "20.10",
+      "change": "+1.33%",
       "volume": "Normal"
     },
     {
       "ticker": "ESTC",
-      "price": "76.61",
-      "change": "-4.70%",
+      "price": "76.76",
+      "change": "-7.53%",
       "volume": "Normal"
     },
     {
       "ticker": "HOOD",
-      "price": "72.43",
-      "change": "+4.68%",
+      "price": "73.24",
+      "change": "+5.88%",
       "volume": "Normal"
     },
     {
       "ticker": "COIN",
-      "price": "92.87",
-      "change": "-19.26%",
+      "price": "92.41",
+      "change": "-16.38%",
       "volume": "Normal"
     }
   ],
   "feed": "Yahoo (free)",
   "status": "LIVE SYNC",
-  "lastRun": "2026-12-17T22:18:22.817688+00:00"
+  "lastRun": "2026-12-18T17:55:09.419820+00:00"
 }
