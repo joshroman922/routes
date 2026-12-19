@@ -215,7 +215,7 @@
     }
   ],
   "regime": {
-    "label": "NORMAL \u00b7 VIX 17.2",
+    "label": "NORMAL \u00b7 VIX 17.4",
     "note": "Ordinary conditions. Standard risk/reward."
   },
   "watchlist": [
@@ -282,5 +282,5 @@
   ],
   "feed": "Yahoo (free)",
   "status": "LIVE SYNC",
-  "lastRun": "2026-12-18T21:21:07.488557+00:00"
+  "lastRun": "2026-12-19T00:44:11.551600+00:00"
 }
