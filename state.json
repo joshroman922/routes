@@ -215,11 +215,72 @@
     }
   ],
   "regime": {
-    "label": "NORMAL \u00b7 VIX 17.4",
+    "label": "NORMAL \u00b7 VIX 17.0",
     "note": "Ordinary conditions. Standard risk/reward."
   },
-  "watchlist": [],
+  "watchlist": [
+    {
+      "ticker": "MSFT",
+      "price": "458.76",
+      "change": "-5.32%",
+      "volume": "Normal"
+    },
+    {
+      "ticker": "V",
+      "price": "432.70",
+      "change": "+7.67%",
+      "volume": "Normal"
+    },
+    {
+      "ticker": "MA",
+      "price": "658.99",
+      "change": "+5.34%",
+      "volume": "Normal"
+    },
+    {
+      "ticker": "JPM",
+      "price": "305.93",
+      "change": "-1.48%",
+      "volume": "Normal"
+    },
+    {
+      "ticker": "NVDA",
+      "price": "141.44",
+      "change": "+12.67%",
+      "volume": "Normal"
+    },
+    {
+      "ticker": "GS",
+      "price": "820.70",
+      "change": "+3.80%",
+      "volume": "Normal"
+    },
+    {
+      "ticker": "GAP",
+      "price": "18.98",
+      "change": "-9.36%",
+      "volume": "Normal"
+    },
+    {
+      "ticker": "ESTC",
+      "price": "80.70",
+      "change": "+7.90%",
+      "volume": "Normal"
+    },
+    {
+      "ticker": "HOOD",
+      "price": "75.05",
+      "change": "+20.72%",
+      "volume": "Normal"
+    },
+    {
+      "ticker": "COIN",
+      "price": "96.83",
+      "change": "-5.04%",
+      "volume": "Normal"
+    }
+  ],
   "feed": "Yahoo (free)",
   "status": "LIVE SYNC",
-  "lastRun": "2026-12-21T21:20:27.212965+00:00"
+  "lastRun": "2026-12-22T02:45:35.493890+00:00"
 }
