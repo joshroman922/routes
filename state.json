@@ -215,72 +215,72 @@
     }
   ],
   "regime": {
-    "label": "NORMAL \u00b7 VIX 15.4",
+    "label": "NORMAL \u00b7 VIX 15.6",
     "note": "Ordinary conditions. Standard risk/reward."
   },
   "watchlist": [
     {
       "ticker": "MSFT",
-      "price": "463.73",
-      "change": "-5.91%",
+      "price": "461.45",
+      "change": "-6.37%",
       "volume": "Normal"
     },
     {
       "ticker": "V",
-      "price": "447.08",
-      "change": "+4.08%",
+      "price": "446.98",
+      "change": "+4.06%",
       "volume": "Normal"
     },
     {
       "ticker": "MA",
-      "price": "682.01",
-      "change": "+2.26%",
+      "price": "684.65",
+      "change": "+2.65%",
       "volume": "Normal"
     },
     {
       "ticker": "JPM",
-      "price": "311.42",
+      "price": "311.43",
       "change": "-3.57%",
       "volume": "Normal"
     },
     {
       "ticker": "NVDA",
-      "price": "141.85",
-      "change": "-5.74%",
+      "price": "139.93",
+      "change": "-7.02%",
       "volume": "Normal"
     },
     {
       "ticker": "GS",
-      "price": "817.37",
-      "change": "+0.55%",
+      "price": "815.11",
+      "change": "+0.28%",
       "volume": "Normal"
     },
     {
       "ticker": "GAP",
-      "price": "18.99",
-      "change": "-19.81%",
+      "price": "18.82",
+      "change": "-20.51%",
       "volume": "Normal"
     },
     {
       "ticker": "ESTC",
-      "price": "78.79",
-      "change": "-6.51%",
+      "price": "79.03",
+      "change": "-6.23%",
       "volume": "Normal"
     },
     {
       "ticker": "HOOD",
-      "price": "73.83",
-      "change": "+8.70%",
+      "price": "72.12",
+      "change": "+6.19%",
       "volume": "Normal"
     },
     {
       "ticker": "COIN",
-      "price": "98.08",
-      "change": "-8.37%",
+      "price": "96.06",
+      "change": "-10.26%",
       "volume": "Normal"
     }
   ],
   "feed": "Yahoo (free)",
   "status": "LIVE SYNC",
-  "lastRun": "2026-12-28T23:04:08.312373+00:00"
+  "lastRun": "2026-12-29T20:31:10.995101+00:00"
 }
