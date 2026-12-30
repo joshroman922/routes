@@ -221,66 +221,66 @@
   "watchlist": [
     {
       "ticker": "MSFT",
-      "price": "461.45",
-      "change": "-6.37%",
+      "price": "461.84",
+      "change": "-6.29%",
       "volume": "Normal"
     },
     {
       "ticker": "V",
-      "price": "446.98",
-      "change": "+4.06%",
+      "price": "446.89",
+      "change": "+4.03%",
       "volume": "Normal"
     },
     {
       "ticker": "MA",
-      "price": "684.65",
-      "change": "+2.65%",
+      "price": "683.18",
+      "change": "+2.43%",
       "volume": "Normal"
     },
     {
       "ticker": "JPM",
-      "price": "311.43",
-      "change": "-3.57%",
+      "price": "311.19",
+      "change": "-3.64%",
       "volume": "Normal"
     },
     {
       "ticker": "NVDA",
-      "price": "139.93",
-      "change": "-7.02%",
+      "price": "140.11",
+      "change": "-6.90%",
       "volume": "Normal"
     },
     {
       "ticker": "GS",
-      "price": "815.11",
-      "change": "+0.28%",
+      "price": "813.62",
+      "change": "+0.09%",
       "volume": "Normal"
     },
     {
       "ticker": "GAP",
-      "price": "18.82",
-      "change": "-20.51%",
+      "price": "18.88",
+      "change": "-20.27%",
       "volume": "Normal"
     },
     {
       "ticker": "ESTC",
-      "price": "79.03",
-      "change": "-6.23%",
+      "price": "79.08",
+      "change": "-6.17%",
       "volume": "Normal"
     },
     {
       "ticker": "HOOD",
-      "price": "72.12",
-      "change": "+6.19%",
+      "price": "72.07",
+      "change": "+6.11%",
       "volume": "Normal"
     },
     {
       "ticker": "COIN",
-      "price": "96.06",
-      "change": "-10.26%",
+      "price": "96.40",
+      "change": "-9.94%",
       "volume": "Normal"
     }
   ],
   "feed": "Yahoo (free)",
   "status": "LIVE SYNC",
-  "lastRun": "2026-12-29T20:31:10.995101+00:00"
+  "lastRun": "2026-12-30T01:42:52.929727+00:00"
 }
