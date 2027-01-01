@@ -215,72 +215,72 @@
     }
   ],
   "regime": {
-    "label": "NORMAL \u00b7 VIX 18.1",
+    "label": "NORMAL \u00b7 VIX 17.7",
     "note": "Ordinary conditions. Standard risk/reward."
   },
   "watchlist": [
     {
       "ticker": "MSFT",
-      "price": "456.62",
-      "change": "-6.28%",
+      "price": "457.31",
+      "change": "-6.14%",
       "volume": "Normal"
     },
     {
       "ticker": "V",
-      "price": "434.68",
-      "change": "+1.38%",
+      "price": "434.24",
+      "change": "+1.28%",
       "volume": "Normal"
     },
     {
       "ticker": "MA",
-      "price": "665.12",
-      "change": "+0.20%",
+      "price": "663.60",
+      "change": "-0.03%",
       "volume": "Normal"
     },
     {
       "ticker": "JPM",
-      "price": "305.33",
-      "change": "-5.27%",
+      "price": "305.29",
+      "change": "-5.28%",
       "volume": "Normal"
     },
     {
       "ticker": "NVDA",
-      "price": "134.93",
-      "change": "-11.55%",
+      "price": "134.85",
+      "change": "-11.60%",
       "volume": "Normal"
     },
     {
       "ticker": "GS",
-      "price": "797.78",
-      "change": "-3.94%",
+      "price": "797.02",
+      "change": "-4.03%",
       "volume": "Normal"
     },
     {
       "ticker": "GAP",
-      "price": "18.39",
-      "change": "-20.82%",
+      "price": "18.45",
+      "change": "-20.54%",
       "volume": "Normal"
     },
     {
       "ticker": "ESTC",
-      "price": "80.61",
-      "change": "-5.14%",
+      "price": "80.67",
+      "change": "-5.06%",
       "volume": "Normal"
     },
     {
       "ticker": "HOOD",
-      "price": "70.05",
-      "change": "+1.07%",
+      "price": "69.96",
+      "change": "+0.94%",
       "volume": "Normal"
     },
     {
       "ticker": "COIN",
-      "price": "94.30",
-      "change": "-9.25%",
+      "price": "94.46",
+      "change": "-9.09%",
       "volume": "Normal"
     }
   ],
   "feed": "Yahoo (free)",
   "status": "LIVE SYNC",
-  "lastRun": "2026-12-31T20:17:00.778954+00:00"
+  "lastRun": "2027-01-01T01:28:27.010201+00:00"
 }
